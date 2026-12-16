@@ -8,3 +8,5 @@ Files for the group work in R.
 - dose-cohort.csv: cancer cases and person years by dose group in three cohorts.
 
 Keep all four files in one folder and set it as the working directory (RStudio: Session > Set Working Directory > To Source File Location).
+
+The folder fits holds the four brms models that practical.R fits, already estimated. Keep it next to practical.R: brm() with file = "fits/..." then loads a stored model in seconds instead of compiling and sampling it. If your formula, data or priors differ from the stored model, brms fits it again.
